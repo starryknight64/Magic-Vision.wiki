@@ -87,6 +87,9 @@ Pneumatics Resources
 * http://youtu.be/6ZQ2ek0L6so
 * http://ark42.com/mtg/
 
+# JonPaul Laskis "Magic The Gathering Card Sorting Machine"
+* http://www.coroflot.com/jplaskis/Magic-The-Gathering-Card-Sorting-Machine
+
 # Android
 * DroidCam
  * http://www.dev47apps.com/
