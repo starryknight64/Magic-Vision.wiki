@@ -1,0 +1,92 @@
+### How to Setup Git Extensions for GitHub
+http://www.paulrohde.com/github-101-on-windows/
+
+# Introduction
+Here are a few pages I found for cataloging your Magic cards:
+
+1. http://community.wizards.com/go/thread/view/75842/27402381/How_do_you_organize_your_MTG_collection!?pg=7
+1. http://community.wizards.com/go/thread/view/75842/27129561/Wish_Me_Luck!?pg=44
+1. http://www.draftmagic.com/2010/11/02/piles-and-piles-of-magic-cards-a-guide-to-organizing-your-card-collection/
+1. http://boardgamegeek.com/thread/296856/a-way-to-catalogue-cards
+
+## Mechanical Auto-Sorter
+* Magic the Gathering Card Sorting Machine
+ * http://forum.arduino.cc/index.php?PHPSESSID=pe9uk2lri62dblotklkhhnegu0&topic=151474.0
+ * https://vimeo.com/82374474
+
+## University Project
+* http://ece.olin.edu/pe/projects/cardcataloger/
+ * They used a PIC18 with built-in USB support for the project:
+ * http://milan.milanovic.org/skola/parport/usbport-03.htm
+ * http://ww1.microchip.com/downloads/en/DeviceDoc/39632e.pdf
+ * They also used suction to pick up the cards
+
+## Lego Mindstorms
+* Using a Printer Feed Mechanism
+ * Card Sorter v0.1 and v0.1.1
+ * http://youtu.be/iaJw2iKumxE
+ * http://youtu.be/eLrLauLKgJc
+* Lego Mindstorms Card Sorting Machine - 52-card Deck
+ * http://youtu.be/g3F_6ngs9B4
+ * http://youtu.be/WIjvgz3luHk
+* Lego Mindstorms NXT- Card Sorting Robot (beta) - 52-card Deck
+ * http://youtu.be/l2CpOVwgaS4
+* NXT Card Color Piling - Land Sorting
+ * http://youtu.be/xsmA-ckwe3s
+
+# Design Ideas
+* Controlling over Bluetooth in C#
+ * http://www.codeproject.com/Articles/31103/Driving-a-Lego-Mindstorms-Bot-Using-C
+* Controlling over Bluetooth/USB in C#
+ * http://www.mindsqualls.net
+
+## Card Dealing
+* http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=5e79202f-37ea-4548-aed2-c42434103771
+* http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=0da42c94-5c28-41e1-bd3f-eab65b37dfd2
+* http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=8b769485-5138-402b-908d-c2c3a89fb7b3
+* http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=d5d40333-1747-4f0d-b3cf-99495e633540
+* http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=7282875e-fdbb-4e52-9f32-a3a6f3601a3c
+
+## Using Pneumatic Suction
+* Vertigo III - Window-Climbing Robot using Pneumatic Suction Cups
+ * http://us.mindstorms.lego.com/en-us/Community/NXTLog/DisplayProject.aspx?id=d951c84b-8a5b-4dd6-a79f-6b37b498d202
+ * http://bricks.stackexchange.com/questions/1074/lego-compatible-suction-cups
+Pneumatics Resources
+ * http://education.lego.com/en-us/lego-education-product-database/machines-and-mechanisms/9641-pneumatics-add-on-set/
+* Buy Pneumatics Here
+ * http://www.bricklink.com/
+ * http://www.legoeducation.com
+ * http://www.bigbenbricks.com
+
+# Magic the Gathering Expansions
+* How to tell which set is which
+ * http://www.abugames.com/Magic_the_Gathering_Edition_Guide.html
+* Official List of all MtG Expansions
+ * http://www.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/products/allproducts
+* MagicCards.info
+ * http://magiccards.info/
+* Gatherer
+ * http://gatherer.wizards.com/Pages/Default.aspx
+
+# YenTheFirst card_scan
+* https://github.com/YenTheFirst/card_scan
+* http://youtu.be/ACbvvZQ3Zdk
+* http://youtu.be/ppNy9fdw91E
+* http://youtu.be/BtomlOowILc
+
+# Aaron Patterson magic_scan
+* https://github.com/tenderlove/magic_scan
+* http://youtu.be/KVemLDOF_MM
+
+# BronasBrothers Cardy Alpha Test 1
+* http://youtu.be/ffebqDuh048
+
+# Magic Vision
+* http://www.reddit.com/r/magicTCG/comments/lccrx/full_source_code_of_the_mtg_card_image/
+* https://github.com/petesimard/Magic-Vision
+* http://youtu.be/6ZQ2ek0L6so
+* http://ark42.com/mtg/
+
+# Android
+* DroidCam
+ * http://www.dev47apps.com/
